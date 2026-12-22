@@ -1,0 +1,909 @@
+```html
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>কাদেরস (Kader's) | খাঁটি ও কেমিক্যালমুক্ত শুটকি অনলাইন শপ - লইট্টা, চিংড়ি, ছুরি, ফাইস্যা</title>
+    
+    <!-- Primary SEO Meta Tags -->
+    <meta name="description" content="কাদেরস (Kader's) থেকে অর্ডার করুন সরাসরি কক্সবাজারের খাঁটি ও ১০০% কেমিক্যালমুক্ত সামুদ্রিক ও মিঠাপানির শুটকি। লইট্টা, চিংড়ি, ছুরি, ফাইস্যা, লাক্ষা ও রূপচাঁদা শুটকি সারা বাংলাদেশে ক্যাশ অন ডেলিভারিতে পৌঁছে যাবে আপনার ঘরে।">
+    <meta name="keywords" content="কাদেরস, কাদেরস শুটকি, খাঁটি শুটকি, কেমিক্যালমুক্ত শুটকি, লইট্টা শুটকি, চিংড়ি শুটকি, ছুরি শুটকি, ফাইস্যা শুটকি, কক্সবাজার শুটকি, অর্গানিক শুটকি, শুটকি অনলাইন শপ বাংলাদেশ, Kader's shutki, fresh dry fish Bangladesh, chemical free shutki, organic shutki Cox's Bazar">
+    <meta name="author" content="Kader's (কাদেরস)">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Canonical URL (লাইভ ডোমেইন যুক্ত করার পর লিংকটি আপডেট করবেন) -->
+    <link rel="canonical" href="https://kadersshutki.com/">
+    
+    <!-- Google Search Console Verification (Search Console থেকে পাওয়া কোডটি এখানে বসাবেন) -->
+    <!-- <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE" /> -->
+    
+    <!-- Open Graph / Facebook / WhatsApp Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="bn_BD">
+    <meta property="og:site_name" content="কাদেরস (Kader's)">
+    <meta property="og:title" content="কাদেরস (Kader's) | খাঁটি ও কেমিক্যালমুক্ত শুটকি অনলাইন শপ">
+    <meta property="og:description" content="কক্সবাজারের রোদে প্রাকৃতিকভাবে শুকানো লবণমুক্ত ও কেমিক্যালমুক্ত লইট্টা, চিংড়ি, ছুরি ও ফাইস্যা শুটকি এখন সারা বাংলাদেশে ক্যাশ অন ডেলিভারিতে।">
+    <meta property="og:url" content="https://kadersshutki.com/">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="কাদেরস (Kader's) | খাঁটি ও কেমিক্যালমুক্ত শুটকি অনলাইন শপ">
+    <meta name="twitter:description" content="সরাসরি কক্সবাজারের খাঁটি লইট্টা, চিংড়ি, ছুরি ও ফাইস্যা শুটকি অনলাইনে অর্ডার করুন। সারা বাংলাদেশে হোম ডেলিভারি।">
+    
+    <!-- JSON-LD Structured Data (LocalBusiness / OnlineStore) for Google Rich Results -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Store",
+      "name": "কাদেরস (Kader's)",
+      "alternateName": "Kader's Shutki",
+      "description": "কক্সবাজারের খাঁটি ও ১০০% কেমিক্যালমুক্ত সামুদ্রিক এবং মিঠাপানির শুটকি (লইট্টা, ছুরি, চিংড়ি, ফাইস্যা, লাক্ষা, রূপচাঁদা) অনলাইন শপ।",
+      "url": "https://kadersshutki.com/",
+      "telephone": "+8801700000000",
+      "priceRange": "৳৳",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "কক্সবাজার শুটকি মহল",
+        "addressLocality": "Cox's Bazar",
+        "addressCountry": "BD"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Bangladesh"
+      },
+      "openingHours": "Mo-Su 09:00-22:00",
+      "paymentAccepted": "Cash on Delivery, bKash, Nagad"
+    }
+    </script>
+    
+    <!-- Google Fonts: Hind Siliguri for clean Bengali Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        bengali: ['"Hind Siliguri"', 'sans-serif'],
+                    },
+                    colors: {
+                        ocean: {
+                            DEFAULT: '#0f4c5c',
+                            dark: '#093440',
+                            light: '#19697d',
+                        },
+                        sunset: {
+                            DEFAULT: '#e36414',
+                            dark: '#c2510a',
+                            light: '#f48c06',
+                        },
+                        cream: '#fdfbf7',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: #fdfbf7;
+            color: #1f2937;
+        }
+        /* Custom Scrollbar for Cart */
+        .cart-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+        .cart-scroll::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        .cart-scroll::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-sunset selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-ocean-dark text-white text-center text-sm py-2 px-4">
+        <p><i class="fa-solid fa-truck-fast text-sunset-light mr-2"></i>সারাদেশে হোম ডেলিভারি ও ক্যাশ অন ডেলিভারি সুবিধা! ১৫০০ টাকার বেশি অর্ডারে ফ্রি ভ্যাকুয়াম প্যাকেজিং।</p>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-2xl bg-ocean text-white flex items-center justify-center shadow-md group-hover:bg-sunset transition-colors duration-300">
+                        <i class="fa-solid fa-fish-fins text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="block text-2xl font-bold text-ocean leading-none">কাদেরস</span>
+                        <span class="block text-xs text-gray-500 mt-0.5 font-medium">খাঁটি ও কেমিক্যালমুক্ত শুটকি</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-8 font-medium text-gray-700">
+                    <a href="#home" class="hover:text-sunset transition-colors">হোম</a>
+                    <a href="#products" class="hover:text-sunset transition-colors">আমাদের শুটকি</a>
+                    <a href="#products" onclick="filterCategory('combo')" class="hover:text-sunset transition-colors">কম্বো প্যাক</a>
+                    <a href="#why-us" class="hover:text-sunset transition-colors">কেন আমরা</a>
+                    <a href="#contact" class="hover:text-sunset transition-colors">যোগাযোগ</a>
+                </nav>
+
+                <!-- Cart Button & Mobile Menu Toggle -->
+                <div class="flex items-center gap-3">
+                    <button onclick="openCart()" class="relative flex items-center gap-2 bg-ocean hover:bg-ocean-dark text-white px-4 py-2.5 rounded-xl font-medium transition-all shadow-sm active:scale-95">
+                        <i class="fa-solid fa-basket-shopping text-lg"></i>
+                        <span class="hidden sm:inline">কার্ট</span>
+                        <span id="cart-badge" class="absolute -top-2 -right-2 bg-sunset text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center border-2 border-white shadow-sm">0</span>
+                    </button>
+                    
+                    <button onclick="toggleMobileMenu()" class="md:hidden p-2.5 rounded-xl text-ocean hover:bg-gray-100 transition-colors" aria-label="Menu">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+            <a href="#home" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl hover:bg-cream font-medium text-gray-800">হোম</a>
+            <a href="#products" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl hover:bg-cream font-medium text-gray-800">আমাদের শুটকি</a>
+            <a href="#products" onclick="filterCategory('combo'); toggleMobileMenu();" class="block px-4 py-2.5 rounded-xl hover:bg-cream font-medium text-gray-800">কম্বো প্যাক</a>
+            <a href="#why-us" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl hover:bg-cream font-medium text-gray-800">কেন আমরা</a>
+            <a href="#contact" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl hover:bg-cream font-medium text-gray-800">যোগাযোগ</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-ocean text-white overflow-hidden">
+        <!-- Decorative Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+                <defs>
+                    <pattern id="wave-pattern" x="0" y="0" width="80" height="80" patternUnits="userSpaceOnUse">
+                        <path d="M0 40 Q20 20 40 40 T80 40" fill="none" stroke="currentColor" stroke-width="2"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#wave-pattern)"/>
+            </svg>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <!-- Hero Text Content -->
+                <div class="space-y-6 text-center md:text-left">
+                    <span class="inline-flex items-center gap-2 bg-white/15 border border-white/20 text-sunset-light px-4 py-1.5 rounded-full text-sm font-medium">
+                        <i class="fa-solid fa-certificate"></i> ১০০% প্রাকৃতিক ও কেমিক্যালমুক্ত
+                    </span>
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight">
+                        সরাসরি কক্সবাজারের খাঁটি ও কেমিক্যালমুক্ত শুটকি
+                    </h1>
+                    <p class="text-lg text-gray-200 max-w-xl mx-auto md:mx-0">
+                        রোদে প্রাকৃতিকভাবে শুকানো, লবণমুক্ত ও দুর্গন্ধহীন প্রিমিয়াম মানের লইট্টা, ছুরি, চিংড়ি ও ফাইস্যা শুটকি এখন পৌঁছে যাবে আপনার ঘরের দরজায়।
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 pt-2">
+                        <a href="#products" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-sunset hover:bg-sunset-dark text-white font-semibold px-8 py-3.5 rounded-2xl shadow-lg shadow-sunset/30 transition-all active:scale-95 text-lg">
+                            <span>এখনই অর্ডার করুন</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#why-us" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/25 text-white font-medium px-7 py-3.5 rounded-2xl transition-all text-lg">
+                            <span>আমাদের বৈশিষ্ট্য</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Visual Card -->
+                <div class="relative flex justify-center">
+                    <div class="relative w-full max-w-md bg-white/10 backdrop-blur-sm border border-white/20 rounded-3xl p-6 shadow-2xl">
+                        <div class="bg-cream rounded-2xl p-6 text-gray-800 space-y-4">
+                            <div class="flex items-center justify-between border-b border-gray-200 pb-3">
+                                <span class="font-bold text-ocean text-lg">আজকের জনপ্রিয় কম্বো</span>
+                                <span class="bg-sunset text-white text-xs font-bold px-3 py-1 rounded-full">সেরা অফার</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-sunset/20 to-ocean/20 flex items-center justify-center text-sunset shrink-0">
+                                    <i class="fa-solid fa-box-open text-3xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg text-ocean">ফ্যামিলি কম্বো প্যাক</h3>
+                                    <p class="text-sm text-gray-600">লইট্টা + ছুরি + চিংড়ি শুটকি (ভ্যাকুয়াম প্যাক)</p>
+                                    <p class="text-xl font-bold text-sunset mt-1">৳ ১৫৫০</p>
+                                </div>
+                            </div>
+                            <button onclick="addToCartById(7, '1kg')" class="w-full bg-ocean hover:bg-ocean-dark text-white font-semibold py-3 rounded-xl transition-colors flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-cart-plus"></i> কার্টে যোগ করুন
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges / Why Choose Us -->
+    <section id="why-us" class="py-14 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <h2 class="text-2xl sm:text-3xl font-bold text-ocean">কেন কাদেরস থেকে শুটকি নেবেন?</h2>
+                <p class="text-gray-600 mt-2">আপনার পরিবারের সুস্বাস্থ্য ও আসল স্বাদের নিশ্চয়তায় আমরা আপসহীন।</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Badge 1 -->
+                <div class="bg-cream rounded-2xl p-6 text-center border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-ocean/10 text-ocean flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-shield-halved text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-ocean mb-1">১০০% কেমিক্যালমুক্ত</h3>
+                    <p class="text-sm text-gray-600">কোনো ধরনের বিষ বা ক্ষতিকর কীটনাশক ছাড়াই সম্পূর্ণ নিরাপদ প্রক্রিয়ায় প্রস্তুত।</p>
+                </div>
+                <!-- Badge 2 -->
+                <div class="bg-cream rounded-2xl p-6 text-center border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-sunset/10 text-sunset flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-sun text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-ocean mb-1">প্রাকৃতিকভাবে শুকানো</h3>
+                    <p class="text-sm text-gray-600">কক্সবাজারের রোদে পরিষ্কার মাচায় প্রাকৃতিকভাবে শুকানো, ফলে স্বাদ ও ঘ্রাণ থাকে অটুট।</p>
+                </div>
+                <!-- Badge 3 -->
+                <div class="bg-cream rounded-2xl p-6 text-center border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-ocean/10 text-ocean flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-box text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-ocean mb-1">প্রিমিয়াম ভ্যাকুয়াম প্যাকেজিং</h3>
+                    <p class="text-sm text-gray-600">এয়ারটাইট ও ভ্যাকুয়াম প্যাকেজিংয়ের কারণে ডেলিভারির সময় কোনো গন্ধ ছড়ায় না।</p>
+                </div>
+                <!-- Badge 4 -->
+                <div class="bg-cream rounded-2xl p-6 text-center border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-sunset/10 text-sunset flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-hand-holding-dollar text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-ocean mb-1">ক্যাশ অন ডেলিভারি</h3>
+                    <p class="text-sm text-gray-600">সারাদেশে ঘরে বসে পণ্য হাতে পেয়ে যাচাই করে মূল্য পরিশোধের সুবিধা।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Catalog Section -->
+    <section id="products" class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div>
+                    <h2 class="text-3xl font-bold text-ocean">আমাদের শুটকি</h2>
+                    <p class="text-gray-600 mt-2">আপনার পছন্দের শুটকি ও পরিমাণ নির্বাচন করে কার্টে যোগ করুন।</p>
+                </div>
+
+                <!-- Category Filter Tabs -->
+                <div id="filter-tabs" class="flex flex-wrap gap-2">
+                    <button data-category="all" onclick="filterCategory('all')" class="filter-btn active px-5 py-2.5 rounded-xl font-semibold text-sm transition-all bg-ocean text-white shadow-sm">
+                        সবগুলো
+                    </button>
+                    <button data-category="sea" onclick="filterCategory('sea')" class="filter-btn px-5 py-2.5 rounded-xl font-semibold text-sm transition-all bg-white text-gray-700 border border-gray-200 hover:border-ocean hover:text-ocean">
+                        সাগরের শুটকি
+                    </button>
+                    <button data-category="freshwater" onclick="filterCategory('freshwater')" class="filter-btn px-5 py-2.5 rounded-xl font-semibold text-sm transition-all bg-white text-gray-700 border border-gray-200 hover:border-ocean hover:text-ocean">
+                        মিঠাপানির শুটকি
+                    </button>
+                    <button data-category="combo" onclick="filterCategory('combo')" class="filter-btn px-5 py-2.5 rounded-xl font-semibold text-sm transition-all bg-white text-gray-700 border border-gray-200 hover:border-ocean hover:text-ocean">
+                        কম্বো প্যাক
+                    </button>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- Products will be dynamically rendered here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-ocean-dark text-white pt-14 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+                <!-- About -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-sunset text-white flex items-center justify-center">
+                            <i class="fa-solid fa-fish-fins text-lg"></i>
+                        </div>
+                        <span class="text-2xl font-bold">কাদেরস (Kader's)</span>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        সরাসরি কক্সবাজার থেকে সংগৃহীত শতভাগ খাঁটি, লবণমুক্ত ও কেমিক্যালমুক্ত শুটকি। আমাদের লক্ষ্য আপনার পরিবারের খাবার টেবিলে নিরাপদ ও সুস্বাদু শুটকি পৌঁছে দেওয়া।
+                    </p>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="space-y-3">
+                    <h3 class="text-lg font-bold text-sunset-light mb-4">যোগাযোগ করুন</h3>
+                    <p class="flex items-center gap-3 text-gray-200 text-sm">
+                        <i class="fa-solid fa-phone text-sunset-light w-5"></i>
+                        <span>+৮৮০ ১৭০০-০০০০০০ (সকাল ৯টা - রাত ১০টা)</span>
+                    </p>
+                    <p class="flex items-center gap-3 text-gray-200 text-sm">
+                        <i class="fa-brands fa-whatsapp text-green-400 w-5 text-base"></i>
+                        <span>WhatsApp: +৮৮০ ১৭০০-০০০০০০</span>
+                    </p>
+                    <p class="flex items-start gap-3 text-gray-200 text-sm">
+                        <i class="fa-solid fa-location-dot text-sunset-light w-5 mt-1"></i>
+                        <span>কক্সবাজার শুটকি মহল, এবং ঢাকা ডিস্ট্রিবিউশন পয়েন্ট, বাংলাদেশ।</span>
+                    </p>
+                </div>
+
+                <!-- Delivery Info -->
+                <div class="space-y-3">
+                    <h3 class="text-lg font-bold text-sunset-light mb-4">ডেলিভারি তথ্য</h3>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-sunset-light"></i> ঢাকার ভেতরে ডেলিভারি চার্জ: ৳৬০ (২৪-৪৮ ঘণ্টা)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-sunset-light"></i> ঢাকার বাইরে ডেলিভারি চার্জ: ৳১২০ (২-৪ দিন)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-sunset-light"></i> পেমেন্ট: ক্যাশ অন ডেলিভারি, বিকাশ, নগদ</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 text-center text-sm text-gray-400">
+                <p>&copy; ২০২৬ কাদেরস (Kader's) — সর্বস্বত্ব সংরক্ষিত।</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-ocean-dark text-white px-6 py-3 rounded-2xl shadow-xl flex items-center gap-3 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+        <i class="fa-solid fa-circle-check text-green-400 text-lg"></i>
+        <span id="toast-message" class="font-medium text-sm">পণ্যটি কার্টে যোগ করা হয়েছে!</span>
+    </div>
+
+    <!-- Shopping Cart Overlay & Drawer -->
+    <div id="cart-overlay" onclick="closeCart()" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 hidden transition-opacity"></div>
+    
+    <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+        <!-- Cart Header -->
+        <div class="flex items-center justify-between px-6 py-4 bg-ocean text-white">
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-basket-shopping text-xl"></i>
+                <h2 class="text-xl font-bold">আপনার কার্ট</h2>
+            </div>
+            <button onclick="closeCart()" class="p-2 rounded-xl hover:bg-white/15 transition-colors">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+        </div>
+
+        <!-- Cart Body (Scrollable) -->
+        <div class="flex-1 overflow-y-auto cart-scroll p-5 space-y-6">
+            <!-- Cart Items List -->
+            <div id="cart-items-container" class="space-y-4">
+                <!-- Dynamic Cart Items -->
+            </div>
+
+            <!-- Empty Cart State -->
+            <div id="empty-cart-state" class="text-center py-12 space-y-3">
+                <div class="w-20 h-20 mx-auto rounded-full bg-gray-100 text-gray-400 flex items-center justify-center">
+                    <i class="fa-solid fa-cart-arrow-down text-3xl"></i>
+                </div>
+                <h3 class="text-lg font-bold text-gray-700">আপনার কার্ট বর্তমানে খালি</h3>
+                <p class="text-sm text-gray-500">পছন্দের শুটকি নির্বাচন করে কার্টে যোগ করুন।</p>
+                <button onclick="closeCart()" class="mt-2 px-6 py-2.5 bg-ocean text-white rounded-xl text-sm font-semibold hover:bg-ocean-dark transition-colors">
+                    শুটকি দেখুন
+                </button>
+            </div>
+
+            <!-- Checkout Form (Shown when cart has items) -->
+            <div id="checkout-section" class="hidden space-y-5 border-t border-gray-200 pt-5">
+                <!-- Order Summary -->
+                <div class="bg-cream p-4 rounded-2xl border border-gray-200 space-y-2 text-sm">
+                    <div class="flex justify-between text-gray-600">
+                        <span>সাবটোটাল:</span>
+                        <span id="cart-subtotal" class="font-semibold text-gray-800">৳ ০</span>
+                    </div>
+                    <div class="flex justify-between items-center text-gray-600">
+                        <span>ডেলিভারি এরিয়া:</span>
+                        <select id="delivery-area" onchange="updateCartUI()" class="bg-white border border-gray-300 rounded-lg px-2 py-1 text-xs font-medium text-gray-800 focus:outline-none focus:ring-2 focus:ring-ocean">
+                            <option value="60">ঢাকার ভেতরে (৳৬০)</option>
+                            <option value="120">ঢাকার বাইরে (৳১২০)</option>
+                        </select>
+                    </div>
+                    <div class="flex justify-between text-gray-600">
+                        <span>ডেলিভারি চার্জ:</span>
+                        <span id="cart-delivery" class="font-semibold text-gray-800">৳ ৬০</span>
+                    </div>
+                    <div class="flex justify-between text-base font-bold text-ocean border-t border-gray-300 pt-2 mt-2">
+                        <span>সর্বমোট বিল:</span>
+                        <span id="cart-total" class="text-sunset text-lg">৳ ৬০</span>
+                    </div>
+                </div>
+
+                <!-- Customer Details Form -->
+                <form id="checkout-form" onsubmit="submitOrder(event)" class="space-y-3">
+                    <h3 class="font-bold text-ocean text-base">অর্ডার কনফার্ম করতে তথ্য দিন</h3>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-700 mb-1">আপনার নাম *</label>
+                        <input type="text" id="cust-name" required placeholder="সম্পূর্ণ নাম লিখুন" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 text-sm focus:outline-none focus:ring-2 focus:ring-ocean focus:border-ocean">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-700 mb-1">মোবাইল নম্বর *</label>
+                        <input type="tel" id="cust-phone" required placeholder="01XXXXXXXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 text-sm focus:outline-none focus:ring-2 focus:ring-ocean focus:border-ocean">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-700 mb-1">সম্পূর্ণ ঠিকানা *</label>
+                        <textarea id="cust-address" required rows="2" placeholder="বাসা/রোড, এলাকা, থানা, জেলা" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 text-sm focus:outline-none focus:ring-2 focus:ring-ocean focus:border-ocean"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-700 mb-1">পেমেন্ট মেথড *</label>
+                        <div class="grid grid-cols-3 gap-2">
+                            <label class="cursor-pointer">
+                                <input type="radio" name="payment" value="ক্যাশ অন ডেলিভারি" checked class="peer sr-only">
+                                <div class="text-center text-xs font-semibold py-2 px-1 rounded-xl border border-gray-300 peer-checked:bg-ocean peer-checked:text-white peer-checked:border-ocean transition-all">ক্যাশ অন</div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="payment" value="বিকাশ" class="peer sr-only">
+                                <div class="text-center text-xs font-semibold py-2 px-1 rounded-xl border border-gray-300 peer-checked:bg-pink-600 peer-checked:text-white peer-checked:border-pink-600 transition-all">বিকাশ</div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="payment" value="নগদ" class="peer sr-only">
+                                <div class="text-center text-xs font-semibold py-2 px-1 rounded-xl border border-gray-300 peer-checked:bg-orange-500 peer-checked:text-white peer-checked:border-orange-500 transition-all">নগদ</div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="pt-2 space-y-2.5">
+                        <button type="submit" class="w-full bg-sunset hover:bg-sunset-dark text-white font-bold py-3 rounded-xl shadow-md transition-all active:scale-95 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span>অর্ডার কনফার্ম করুন</span>
+                        </button>
+                        <button type="button" onclick="sendWhatsAppOrder()" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-xl shadow-md transition-all active:scale-95 flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>WhatsApp-এ অর্ডার পাঠান</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Order Confirmation Modal -->
+    <div id="order-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 text-center shadow-2xl space-y-4">
+            <div class="w-16 h-16 mx-auto rounded-full bg-green-100 text-green-600 flex items-center justify-center">
+                <i class="fa-solid fa-circle-check text-4xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-ocean">অর্ডারটি সফলভাবে গৃহীত হয়েছে!</h3>
+            <p class="text-sm text-gray-600">
+                ধন্যবাদ <span id="modal-cust-name" class="font-bold text-gray-800"></span>! আপনার অর্ডার আইডি:
+                <span id="modal-order-id" class="inline-block bg-cream border border-ocean/20 text-ocean font-bold px-3 py-1 rounded-lg mt-1">#KD-1234</span>
+            </p>
+            <p class="text-sm text-gray-600 bg-gray-50 p-3 rounded-xl">
+                আমাদের প্রতিনিধি শীঘ্রই আপনার মোবাইল নম্বরে কল করে অর্ডারটি নিশ্চিত করবেন।
+            </p>
+            <button onclick="closeOrderModal()" class="w-full bg-ocean hover:bg-ocean-dark text-white font-semibold py-3 rounded-xl transition-colors">
+                ঠিক আছে
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Product Data
+        const products = [
+            {
+                id: 1,
+                name: 'লইট্টা শুটকি',
+                englishName: 'Loitta Shutki',
+                category: 'sea',
+                categoryLabel: 'সাগরের শুটকি',
+                basePriceKg: 850,
+                badge: 'সর্বাধিক বিক্রিত',
+                description: 'নরম ও সুস্বাদু প্রিমিয়াম কক্সবাজারের লইট্টা শুটকি। ভর্তা ও ভুনার জন্য সেরা।',
+                colorFrom: 'from-amber-100',
+                colorTo: 'to-orange-200',
+                iconColor: 'text-sunset',
+                isCombo: false
+            },
+            {
+                id: 2,
+                name: 'ছুরি শুটকি',
+                englishName: 'Churi Shutki',
+                category: 'sea',
+                categoryLabel: 'সাগরের শুটকি',
+                basePriceKg: 1100,
+                badge: 'প্রিমিয়াম',
+                description: 'সম্পূর্ণ লবণমুক্ত ও চকচকে ছুরি শুটকি, রান্না করলে দারুণ ঘ্রাণ ছড়ায়।',
+                colorFrom: 'from-sky-100',
+                colorTo: 'to-teal-200',
+                iconColor: 'text-ocean',
+                isCombo: false
+            },
+            {
+                id: 3,
+                name: 'চিংড়ি শুটকি',
+                englishName: 'Chingri Shutki',
+                category: 'sea',
+                categoryLabel: 'সাগরের শুটকি',
+                basePriceKg: 1200,
+                badge: 'জনপ্রিয়',
+                description: 'খোসা ছাড়ানো পরিষ্কার ও টাটকা চিংড়ি শুটকি, ভর্তার জন্য অতুলনীয়।',
+                colorFrom: 'from-orange-100',
+                colorTo: 'to-rose-200',
+                iconColor: 'text-rose-600',
+                isCombo: false
+            },
+            {
+                id: 4,
+                name: 'ফাইস্যা শুটকি',
+                englishName: 'Faissa Shutki',
+                category: 'freshwater',
+                categoryLabel: 'মিঠাপানির শুটকি',
+                basePriceKg: 750,
+                badge: 'বাজেট সেরা',
+                description: 'পরিষ্কারভাবে শুকানো ফাইস্যা শুটকি, আলু ও বেগুন দিয়ে রান্নায় অসাধারণ।',
+                colorFrom: 'from-emerald-100',
+                colorTo: 'to-teal-200',
+                iconColor: 'text-teal-700',
+                isCombo: false
+            },
+            {
+                id: 5,
+                name: 'লাক্ষা শুটকি',
+                englishName: 'Lakkha Shutki',
+                category: 'sea',
+                categoryLabel: 'সাগরের শুটকি',
+                basePriceKg: 2200,
+                badge: 'এক্সক্লুসিভ',
+                description: 'বড় সাইজের ও মাংসল প্রিমিয়াম লাক্ষা শুটকি, উৎসব বা উপহারের জন্য সেরা।',
+                colorFrom: 'from-yellow-100',
+                colorTo: 'to-amber-200',
+                iconColor: 'text-amber-700',
+                isCombo: false
+            },
+            {
+                id: 6,
+                name: 'রূপচাঁদা শুটকি',
+                englishName: 'Rupchanda Shutki',
+                category: 'sea',
+                categoryLabel: 'সাগরের শুটকি',
+                basePriceKg: 2500,
+                badge: 'স্পেশাল',
+                description: 'আসল সাগরের রূপচাঁদা শুটকি, অত্যন্ত সুস্বাদু ও পুষ্টিকর।',
+                colorFrom: 'from-cyan-100',
+                colorTo: 'to-sky-200',
+                iconColor: 'text-ocean',
+                isCombo: false
+            },
+            {
+                id: 7,
+                name: 'ফ্যামিলি কম্বো প্যাক',
+                englishName: 'Loitta + Churi + Chingri',
+                category: 'combo',
+                categoryLabel: 'কম্বো প্যাক',
+                basePriceKg: 1550,
+                badge: 'সেরা সাশ্রয়',
+                description: 'লইট্টা (৫০০ গ্রাম) + ছুরি (৫০০ গ্রাম) + চিংড়ি (২৫০ গ্রাম) — পুরো পরিবারের জন্য।',
+                colorFrom: 'from-orange-200',
+                colorTo: 'to-amber-200',
+                iconColor: 'text-sunset-dark',
+                isCombo: true
+            }
+        ];
+
+        // Weight Multiplier Map
+        const weightOptions = {
+            '250g': { label: '২৫০ গ্রাম', multiplier: 0.25 },
+            '500g': { label: '৫০০ গ্রাম', multiplier: 0.5 },
+            '1kg': { label: '১ কেজি', multiplier: 1 }
+        };
+
+        // Helper: Convert English digits to Bengali digits
+        function toBengaliNumber(num) {
+            const bnDigits = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+            return String(num).replace(/\d/g, d => bnDigits[d]);
+        }
+
+        // Application State
+        let currentCategory = 'all';
+        let cart = [];
+
+        // Render Products Grid
+        function renderProducts() {
+            const grid = document.getElementById('product-grid');
+            const filtered = currentCategory === 'all' 
+                ? products 
+                : products.filter(p => p.category === currentCategory);
+
+            grid.innerHTML = filtered.map(product => {
+                const defaultWeight = product.isCombo ? '1kg' : '500g';
+                const initialPrice = product.isCombo 
+                    ? product.basePriceKg 
+                    : Math.round(product.basePriceKg * weightOptions[defaultWeight].multiplier);
+
+                return `
+                    <article class="bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col overflow-hidden group">
+                        <!-- Styled Visual Header -->
+                        <div class="relative h-44 bg-gradient-to-br ${product.colorFrom} ${product.colorTo} flex items-center justify-center p-4">
+                            <span class="absolute top-3 left-3 bg-white/90 text-ocean text-xs font-bold px-3 py-1 rounded-full shadow-sm">
+                                ${product.categoryLabel}
+                            </span>
+                            <span class="absolute top-3 right-3 bg-sunset text-white text-xs font-bold px-3 py-1 rounded-full shadow-sm">
+                                ${product.badge}
+                            </span>
+                            <div class="w-20 h-20 rounded-full bg-white/70 backdrop-blur-sm flex items-center justify-center shadow-inner group-hover:scale-110 transition-transform duration-300">
+                                <i class="fa-solid ${product.isCombo ? 'fa-box-open' : 'fa-fish-fins'} text-4xl ${product.iconColor}"></i>
+                            </div>
+                        </div>
+
+                        <!-- Card Content -->
+                        <div class="p-5 flex-1 flex flex-col">
+                            <div class="mb-2">
+                                <h3 class="text-xl font-bold text-ocean">${product.name}</h3>
+                                <p class="text-xs text-gray-500">${product.englishName}</p>
+                            </div>
+                            <p class="text-sm text-gray-600 mb-4 flex-1">${product.description}</p>
+
+                            <!-- Weight Selector & Price -->
+                            <div class="space-y-3 pt-3 border-t border-gray-100">
+                                <div class="flex items-center justify-between gap-2">
+                                    ${product.isCombo ? `
+                                        <span class="text-xs font-semibold bg-cream border border-gray-200 px-3 py-1.5 rounded-lg text-gray-700">১.২৫ কেজি কম্বো</span>
+                                    ` : `
+                                        <select id="weight-${product.id}" onchange="updateCardPrice(${product.id})" class="bg-cream border border-gray-200 rounded-lg px-2.5 py-1.5 text-sm font-medium text-gray-800 focus:outline-none focus:ring-2 focus:ring-ocean">
+                                            <option value="250g">২৫০ গ্রাম</option>
+                                            <option value="500g" selected>৫০০ গ্রাম</option>
+                                            <option value="1kg">১ কেজি</option>
+                                        </select>
+                                    `}
+                                    <div class="text-right">
+                                        <span id="price-${product.id}" class="text-xl font-bold text-sunset">৳ ${toBengaliNumber(initialPrice)}</span>
+                                    </div>
+                                </div>
+
+                                <button onclick="addToCart(${product.id})" class="w-full bg-ocean hover:bg-sunset text-white font-semibold py-2.5 rounded-xl transition-colors flex items-center justify-center gap-2 active:scale-95">
+                                    <i class="fa-solid fa-cart-plus"></i>
+                                    <span>অ্যাড টু কার্ট</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        // Filter Products by Category
+        function filterCategory(category) {
+            currentCategory = category;
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.dataset.category === category) {
+                    btn.className = 'filter-btn active px-5 py-2.5 rounded-xl font-semibold text-sm transition-all bg-ocean text-white shadow-sm';
+                } else {
+                    btn.className = 'filter-btn px-5 py-2.5 rounded-xl font-semibold text-sm transition-all bg-white text-gray-700 border border-gray-200 hover:border-ocean hover:text-ocean';
+                }
+            });
+            renderProducts();
+        }
+
+        // Update Price Dynamically when Weight Changes
+        function updateCardPrice(productId) {
+            const product = products.find(p => p.id === productId);
+            const select = document.getElementById(`weight-${productId}`);
+            if (!product || !select) return;
+            const newPrice = Math.round(product.basePriceKg * weightOptions[select.value].multiplier);
+            document.getElementById(`price-${productId}`).textContent = `৳ ${toBengaliNumber(newPrice)}`;
+        }
+
+        // Add to Cart from Product Card
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+            const select = document.getElementById(`weight-${productId}`);
+            const weightKey = product.isCombo ? '1kg' : (select ? select.value : '500g');
+            addToCartById(productId, weightKey);
+        }
+
+        // Core Add to Cart Logic
+        function addToCartById(productId, weightKey) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+
+            const weightLabel = product.isCombo ? '১.২৫ কেজি কম্বো' : weightOptions[weightKey].label;
+            const unitPrice = product.isCombo 
+                ? product.basePriceKg 
+                : Math.round(product.basePriceKg * weightOptions[weightKey].multiplier);
+
+            const cartKey = `${productId}-${weightKey}`;
+            const existing = cart.find(item => item.cartKey === cartKey);
+
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({
+                    cartKey,
+                    id: product.id,
+                    name: product.name,
+                    weightLabel,
+                    unitPrice,
+                    qty: 1
+                });
+            }
+
+            updateCartUI();
+            showToast(`${product.name} (${weightLabel}) কার্টে যোগ করা হয়েছে!`);
+        }
+
+        // Update Item Quantity
+        function changeQty(cartKey, delta) {
+            const item = cart.find(i => i.cartKey === cartKey);
+            if (!item) return;
+            item.qty += delta;
+            if (item.qty <= 0) {
+                cart = cart.filter(i => i.cartKey !== cartKey);
+            }
+            updateCartUI();
+        }
+
+        // Remove Item from Cart
+        function removeItem(cartKey) {
+            cart = cart.filter(i => i.cartKey !== cartKey);
+            updateCartUI();
+        }
+
+        // Render Cart UI & Calculate Totals
+        function updateCartUI() {
+            const badge = document.getElementById('cart-badge');
+            const container = document.getElementById('cart-items-container');
+            const emptyState = document.getElementById('empty-cart-state');
+            const checkoutSection = document.getElementById('checkout-section');
+
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            badge.textContent = toBengaliNumber(totalItems);
+
+            if (cart.length === 0) {
+                container.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                checkoutSection.classList.add('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            checkoutSection.classList.remove('hidden');
+
+            container.innerHTML = cart.map(item => `
+                <div class="flex items-center justify-between gap-3 bg-cream p-3.5 rounded-2xl border border-gray-200">
+                    <div class="flex-1 min-w-0">
+                        <h4 class="font-bold text-ocean text-sm truncate">${item.name}</h4>
+                        <p class="text-xs text-gray-500">${item.weightLabel} • ৳ ${toBengaliNumber(item.unitPrice)}</p>
+                        <p class="text-sm font-bold text-sunset mt-0.5">৳ ${toBengaliNumber(item.unitPrice * item.qty)}</p>
+                    </div>
+                    <div class="flex items-center gap-1.5 bg-white border border-gray-200 rounded-xl p-1">
+                        <button onclick="changeQty('${item.cartKey}', -1)" class="w-7 h-7 rounded-lg hover:bg-gray-100 text-ocean font-bold flex items-center justify-center">-</button>
+                        <span class="w-6 text-center text-sm font-bold">${toBengaliNumber(item.qty)}</span>
+                        <button onclick="changeQty('${item.cartKey}', 1)" class="w-7 h-7 rounded-lg hover:bg-gray-100 text-ocean font-bold flex items-center justify-center">+</button>
+                    </div>
+                    <button onclick="removeItem('${item.cartKey}')" class="p-2 text-gray-400 hover:text-red-500 transition-colors" aria-label="Remove">
+                        <i class="fa-solid fa-trash-can"></i>
+                    </button>
+                </div>
+            `).join('');
+
+            const subtotal = cart.reduce((sum, item) => sum + (item.unitPrice * item.qty), 0);
+            const delivery = parseInt(document.getElementById('delivery-area').value, 10) || 60;
+            const grandTotal = subtotal + delivery;
+
+            document.getElementById('cart-subtotal').textContent = `৳ ${toBengaliNumber(subtotal)}`;
+            document.getElementById('cart-delivery').textContent = `৳ ${toBengaliNumber(delivery)}`;
+            document.getElementById('cart-total').textContent = `৳ ${toBengaliNumber(grandTotal)}`;
+        }
+
+        // Cart Drawer Controls
+        function openCart() {
+            document.getElementById('cart-overlay').classList.remove('hidden');
+            document.getElementById('cart-drawer').classList.remove('translate-x-full');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        function closeCart() {
+            document.getElementById('cart-overlay').classList.add('hidden');
+            document.getElementById('cart-drawer').classList.add('translate-x-full');
+            document.body.classList.remove('overflow-hidden');
+        }
+
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        }
+
+        // Toast Helper
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-message').textContent = message;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 2500);
+        }
+
+        // Submit Order Form
+        function submitOrder(event) {
+            event.preventDefault();
+            if (cart.length === 0) return;
+
+            const name = document.getElementById('cust-name').value.trim();
+            const orderId = `#KD-${Math.floor(1000 + Math.random() * 9000)}`;
+
+            document.getElementById('modal-cust-name').textContent = name;
+            document.getElementById('modal-order-id').textContent = orderId;
+
+            closeCart();
+            const modal = document.getElementById('order-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+
+            // Reset Cart & Form
+            cart = [];
+            document.getElementById('checkout-form').reset();
+            updateCartUI();
+        }
+
+        function closeOrderModal() {
+            const modal = document.getElementById('order-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Generate & Open Pre-filled WhatsApp Order Message
+        function sendWhatsAppOrder() {
+            if (cart.length === 0) return;
+
+            const name = document.getElementById('cust-name').value.trim() || 'উল্লেখ করা হয়নি';
+            const phone = document.getElementById('cust-phone').value.trim() || 'উল্লেখ করা হয়নি';
+            const address = document.getElementById('cust-address').value.trim() || 'উল্লেখ করা হয়নি';
+            const payment = document.querySelector('input[name="payment"]:checked').value;
+            const delivery = parseInt(document.getElementById('delivery-area').value, 10) || 60;
+            const areaText = delivery === 60 ? 'ঢাকার ভেতরে' : 'ঢাকার বাইরে';
+            const subtotal = cart.reduce((sum, item) => sum + (item.unitPrice * item.qty), 0);
+            const total = subtotal + delivery;
+
+            let message = `আসসালামু আলাইকুম, আমি কাদেরস (Kader's) থেকে শুটকি অর্ডার করতে চাই।\n\n`;
+            message += `*অর্ডার তালিকা:*\n`;
+            cart.forEach((item, index) => {
+                message += `${index + 1}. ${item.name} (${item.weightLabel}) x ${item.qty} = ৳${item.unitPrice * item.qty}\n`;
+            });
+            message += `\nসাবটোটাল: ৳${subtotal}\n`;
+            message += `ডেলিভারি (${areaText}): ৳${delivery}\n`;
+            message += `*সর্বমোট বিল: ৳${total}*\n\n`;
+            message += `*কাস্টমারের তথ্য:*\n`;
+            message += `নাম: ${name}\n`;
+            message += `মোবাইল: ${phone}\n`;
+            message += `ঠিকানা: ${address}\n`;
+            message += `পেমেন্ট মেথড: ${payment}`;
+
+            // Replace with your actual WhatsApp number (with country code 880)
+            const whatsappNumber = '880 1876-028765';
+            const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+
+        // Initialize on Load
+        document.addEventListener('DOMContentLoaded', () => {
+            renderProducts();
+            updateCartUI();
+        });
+    </script>
+</body>
+</html>
+```
