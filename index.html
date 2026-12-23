@@ -845,17 +845,22 @@
             const orderId = `#KD-${Math.floor(1000 + Math.random() * 9000)}`;
 
             document.getElementById('modal-cust-name').textContent = name;
-            document.getElementById('modal-order-id').textContent = orderId;
+                document.getElementById('modal-order-id').textContent = orderId;
 
-            closeCart();
-            const modal = document.getElementById('order-modal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
+    if (typeof sendWhatsAppOrder === 'function') {
+        sendWhatsAppOrder();
+    }
 
-            // Reset Cart & Form
-            cart = [];
-            document.getElementById('checkout-form').reset();
-            updateCartUI();
+    closeCart();
+    const modal = document.getElementById('order-modal');
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+
+    // Reset Cart & Form
+    cart = [];
+    document.getElementById('checkout-form').reset();
+    updateCartUI();
+
         }
 
         function closeOrderModal() {
@@ -873,7 +878,7 @@
             const address = document.getElementById('cust-address').value.trim() || 'উল্লেখ করা হয়নি';
             const payment = document.querySelector('input[name="payment"]:checked').value;
             const delivery = parseInt(document.getElementById('delivery-area').value, 10) || 60;
-            const areaText = delivery === 60 ? 'ঢাকার ভেতরে' : 'ঢাকার বাইরে';
+            const areaText = delivery === 60 ? 'কক্সবাজারের ভেতরে' : 'কক্সবাজারের বাইরে';
             const subtotal = cart.reduce((sum, item) => sum + (item.unitPrice * item.qty), 0);
             const total = subtotal + delivery;
 
@@ -892,7 +897,7 @@
             message += `পেমেন্ট মেথড: ${payment}`;
 
             // Replace with your actual WhatsApp number (with country code 880)
-            const whatsappNumber = '880 1876-028765';
+            const whatsappNumber = '8801876028765';
             const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
             window.open(url, '_blank');
         }
