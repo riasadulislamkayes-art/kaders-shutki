@@ -514,7 +514,8 @@
                 colorFrom: 'from-amber-100',
                 colorTo: 'to-orange-200',
                 iconColor: 'text-sunset',
-                isCombo: false
+                isCombo: false,            image: './loitta.jpg',
+
             },
             {
                 id: 2,
@@ -642,9 +643,11 @@
                             <span class="absolute top-3 right-3 bg-sunset text-white text-xs font-bold px-3 py-1 rounded-full shadow-sm">
                                 ${product.badge}
                             </span>
-                            <div class="w-20 h-20 rounded-full bg-white/70 backdrop-blur-sm flex items-center justify-center shadow-inner group-hover:scale-110 transition-transform duration-300">
-                                <i class="fa-solid ${product.isCombo ? 'fa-box-open' : 'fa-fish-fins'} text-4xl ${product.iconColor}"></i>
-                            </div>
+                            ${product.image
+    ? `<img src="${product.image}" alt="${product.name}" class="w-full h-full object-cover" loading="lazy">`
+    : `<div class="w-20 h-20 rounded-full bg-white/70 backdrop-blur-sm flex items-center justify-center shadow-sm"><i class="fa-solid ${product.isCombo ? 'fa-box-open' : 'fa-fish-fins'} text-4xl ${product.iconColor}"></i></div>`
+}
+
                         </div>
 
                         <!-- Card Content -->
